@@ -44,7 +44,7 @@ Gosto de unir conhecimento técnico e criatividade para construir projetos, expl
 ## 📊 Meu GitHub em números
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Alexandre-Feliciano&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub de Alexandre" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Alexandre-Feliciano&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub de Alexandre" />
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alexandre-Feliciano&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais utilizadas" />
 </p>
 
